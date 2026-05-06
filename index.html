@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="KCBlendz — Premium smoothies, sorbets, fruit salads and wellness shots. Order fresh from our kitchen in Mauritius and Nigeria."/>
+  <meta name="theme-color" content="#040e08"/>
+  <meta property="og:title"       content="KCBlendz — Nourish Your Story"/>
+  <meta property="og:description" content="Premium smoothies, sorbets and wellness shots made fresh to order."/>
+  <meta property="og:type"        content="website"/>
+  <title>KCBlendz — Nourish Your Story</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/assets/css/app.css"/>
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f9b55'/><path d='M9 26L7 8h18l-2 18H9z' fill='rgba(255,255,255,.9)'/><path d='M6 8h20' stroke='rgba(255,255,255,.7)' stroke-width='2' stroke-linecap='round'/><rect x='13' y='3' width='6' height='8' rx='3' fill='rgba(255,255,255,.7)'/></svg>"/>
+</head>
+<body>
+
+<!-- ═══════════════ PRELOADER ═══════════════ -->
+<div id="preloader" role="status" aria-label="Loading KCBlendz">
+  <div class="pl-mark">
+    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M7 26L5 7h20l-2 19H7z" fill="rgba(255,255,255,.92)"/>
+      <path d="M4 7h22" stroke="rgba(255,255,255,.7)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="11" y="2" width="8" height="7" rx="4" fill="rgba(255,255,255,.7)"/>
+      <path d="M10 15l2 2 4-5" stroke="rgba(255,255,255,.9)" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="pl-bar"><div class="pl-fill"></div></div>
+  <div class="pl-text">Loading KCBlendz</div>
+</div>
+
+<!-- ═══════════════ STORE SELECTOR ═══════════════ -->
+<section id="store-sel" role="main" aria-label="Select your store">
+  <div class="ss-brand">
+    <div class="ss-mark">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 32L6 9h24l-2 23H8z" fill="rgba(255,255,255,.92)"/>
+        <path d="M4 9h28" stroke="rgba(255,255,255,.7)" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="13" y="2" width="10" height="9" rx="5" fill="rgba(255,255,255,.7)"/>
+        <path d="M12 20l4 4 8-9" stroke="rgba(16,46,30,.9)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h1 class="ss-h1">KCBlendz</h1>
+    <p class="ss-sub">Agro-Processing · Health &amp; Wellness</p>
+  </div>
+
+  <p class="ss-prompt">Select your store to continue</p>
+
+  <div class="ss-stores">
+    <!-- Mauritius -->
+    <div class="ss-card" data-store="mauritius" role="button" tabindex="0" aria-label="Mauritius Store">
+      <div class="ss-flag"><svg viewBox="0 0 40 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="7.5" fill="#EA2839"/><rect y="7.5" width="40" height="7.5" fill="#003DA5"/><rect y="15" width="40" height="7.5" fill="#FFD100"/><rect y="22.5" width="40" height="7.5" fill="#00A551"/></svg></div>
+      <div class="ss-name">Mauritius</div>
+      <div class="ss-meta">Smoothies · Sorbets · Salads · Shots</div>
+      <div class="ss-badge">Rs · Fresh Daily</div>
+    </div>
+    <!-- Nigeria -->
+    <div class="ss-card" data-store="nigeria" role="button" tabindex="0" aria-label="Nigeria Store">
+      <div class="ss-flag"><svg viewBox="0 0 40 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="13.3" height="30" fill="#008751"/><rect x="13.3" width="13.4" height="30" fill="#fff"/><rect x="26.7" width="13.3" height="30" fill="#008751"/></svg></div>
+      <div class="ss-name">Nigeria</div>
+      <div class="ss-meta">Signature Blends · Shots · Packs</div>
+      <div class="ss-badge">₦ · Lagos</div>
+    </div>
+    <!-- Global -->
+    <div class="ss-card" data-store="global" role="button" tabindex="0" aria-label="Global Store">
+      <div class="ss-flag"><svg viewBox="0 0 40 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="30" rx="2" fill="#1a3a6b"/><circle cx="20" cy="15" r="9" stroke="rgba(255,255,255,.55)" stroke-width="1.2" fill="none"/><line x1="20" y1="6" x2="20" y2="24" stroke="rgba(255,255,255,.4)" stroke-width=".9"/><line x1="11" y1="15" x2="29" y2="15" stroke="rgba(255,255,255,.4)" stroke-width=".9"/><path d="M12 10h16M12 20h16" stroke="rgba(255,255,255,.28)" stroke-width=".9"/></svg></div>
+      <div class="ss-name">Global</div>
+      <div class="ss-meta">Powders · Teas · Dried Fruits</div>
+      <div class="ss-badge">$ · Worldwide Shipping</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ APP ═══════════════ -->
+<div id="app" aria-hidden="true">
+
+  <!-- Store strip -->
+  <div class="strip" id="strip" aria-live="polite">Viewing <strong>KCBlendz Store</strong></div>
+
+  <!-- ── Header ── -->
+  <header id="hdr" role="banner">
+    <div class="wrap hdr-in">
+      <a class="logo" onclick="goTo('hero')" aria-label="KCBlendz home">
+        <div class="logo-mk" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 18L3 5h14l-1 13H4z" fill="rgba(255,255,255,.92)"/>
+            <path d="M2 5h16" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="7" y="1" width="6" height="5" rx="3" fill="rgba(255,255,255,.7)"/>
+            <path d="M7 11l2 2 4-4" stroke="rgba(16,46,30,.9)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="logo-txt">KCBlendz</span>
+      </a>
+
+      <nav class="hdr-sp" aria-label="Main navigation">
+        <div style="display:flex;align-items:center;gap:8px;justify-content:center">
+          <button onclick="goTo('prods-sec')" style="background:none;border:none;font-family:var(--ff-b);font-size:.82rem;font-weight:600;color:var(--w60);cursor:pointer;padding:6px 10px;border-radius:var(--rpill);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--w60)'">Menu</button>
+          <button onclick="goTo('sub-sec')" style="background:none;border:none;font-family:var(--ff-b);font-size:.82rem;font-weight:600;color:var(--w60);cursor:pointer;padding:6px 10px;border-radius:var(--rpill);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--w60)'">Subscribe</button>
+          <button onclick="goTo('wellness-sec')" style="background:none;border:none;font-family:var(--ff-b);font-size:.82rem;font-weight:600;color:var(--w60);cursor:pointer;padding:6px 10px;border-radius:var(--rpill);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--w60)'">Wellness</button>
+          <button onclick="goTo('contact-sec')" style="background:none;border:none;font-family:var(--ff-b);font-size:.82rem;font-weight:600;color:var(--w60);cursor:pointer;padding:6px 10px;border-radius:var(--rpill);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--w60)'">Contact</button>
+        </div>
+      </nav>
+
+      <!-- Store chip -->
+      <button class="store-chip" onclick="changeStore()" aria-label="Change store">
+        <div class="chip-flag" id="chip-flag"><svg viewBox="0 0 40 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="7.5" fill="#EA2839"/><rect y="7.5" width="40" height="7.5" fill="#003DA5"/><rect y="15" width="40" height="7.5" fill="#FFD100"/><rect y="22.5" width="40" height="7.5" fill="#00A551"/></svg></div>
+        <span id="chip-name">Mauritius</span>
+        <div class="chip-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      </button>
+
+      <!-- Cart -->
+      <button id="cart-btn-el" class="cart-btn" onclick="openCart()" aria-label="Open cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span id="cart-label">Cart</span>
+        <span class="cart-ct" id="cart-ct" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── Category nav ── -->
+  <nav id="cnav" aria-label="Product categories">
+    <div class="cnav-in" id="cnav-in"></div>
+  </nav>
+
+  <!-- ── Main content ── -->
+  <main id="content">
+
+    <!-- Hero -->
+    <section id="hero" aria-labelledby="hero-h1">
+      <div class="hero-layout">
+        <div class="hero-text">
+          <div class="hero-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            100% Natural · Made Fresh · No Additives
+          </div>
+          <h1 class="hero-h1" id="hero-h1">Nourish Your<br><em>Story</em></h1>
+          <p class="hero-p">Premium smoothies, sorbets and wellness shots crafted from the freshest fruits. Real ingredients. Real flavour. Delivered to your door.</p>
+          <div class="hero-acts">
+            <button class="btn-p" onclick="goTo('prods-sec')" aria-label="Browse our menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Browse Menu
+            </button>
+            <button class="btn-g" onclick="openBuilder()" aria-label="Build your own blend">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26A7 7 0 0 1 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6M10 17v4M14 17v4"/></svg>
+              Build Your Blend
+            </button>
+          </div>
+        </div>
+        <div class="hero-cups" aria-hidden="true">
+          <div class="hcup-wrap">
+            <div id="hcup-1"></div>
+            <div class="hcup-lbl" id="hcup-lbl-1"></div>
+          </div>
+          <div class="hcup-wrap">
+            <div id="hcup-2"></div>
+            <div class="hcup-lbl" id="hcup-lbl-2"></div>
+          </div>
+          <div class="hcup-wrap">
+            <div id="hcup-3"></div>
+            <div class="hcup-lbl" id="hcup-lbl-3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Builder promo -->
+    <div class="builder-promo rv" id="builder-banner">
+      <div class="bp-bg" aria-hidden="true"></div>
+      <div class="bp-text">
+        <div class="bp-ey">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26A7 7 0 0 1 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6M10 17v4M14 17v4"/></svg>
+          Custom Smoothie Builder
+        </div>
+        <h2 class="bp-h">Build Your Perfect Blend</h2>
+        <p class="bp-sub">Choose up to 3 fruits, your base, cup size and nutritional boosters. We make it fresh, exactly as you design it.</p>
+      </div>
+      <div class="bp-cta">
+        <button class="btn-p" onclick="openBuilder()" aria-label="Open smoothie builder">
+          Start Building
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Products section -->
+    <section id="prods-sec" aria-labelledby="ptitle">
+      <div class="sec-hdr">
+        <div>
+          <h2 class="sec-title" id="ptitle">All Products</h2>
+          <p class="sec-sub" id="psub"></p>
+        </div>
+        <button class="sec-link" onclick="goTo('contact-sec')" aria-label="Request a custom order">
+          Custom order
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="sub-chips hidden" id="sub-chips"></div>
+      <div class="pgrid" id="pgrid" role="list"></div>
+    </section>
+
+    <!-- Subscriptions -->
+    <section id="sub-sec" class="sub-sec" aria-labelledby="sub-title">
+      <div class="sec-hdr rv">
+        <div>
+          <h2 class="sec-title" id="sub-title">Subscription Plans</h2>
+          <p class="sec-sub">Save more, stress less. Fresh smoothies on a schedule that works for you.</p>
+        </div>
+      </div>
+      <div class="sub-grid" id="sub-grid"></div>
+    </section>
+
+    <!-- Wellness hub -->
+    <section id="wellness-sec" aria-labelledby="well-title" style="padding:var(--s16) 0">
+      <div class="sec-hdr rv">
+        <div>
+          <h2 class="sec-title" id="well-title">Wellness Hub</h2>
+          <p class="sec-sub">Insights on nutrition, lifestyle and the ingredients we love.</p>
+        </div>
+        <a href="https://wa.me/2348024655191" target="_blank" rel="noopener noreferrer" class="sec-link" aria-label="Ask our nutritionist on WhatsApp">
+          Ask our nutritionist
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="well-grid" id="well-grid"></div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact-sec" aria-labelledby="contact-title" style="padding:var(--s16) 0">
+      <div class="sec-hdr rv">
+        <div>
+          <h2 class="sec-title" id="contact-title">Get In Touch</h2>
+          <p class="sec-sub">Place a custom order, ask about catering or just say hello.</p>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info rv">
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--f300)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.59A2 2 0 0 1 3.77 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Phone / WhatsApp</div>
+              <div class="ci-val"><a href="tel:+2348024655191" aria-label="Call us">+234 802 465 5191</a></div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--a300)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Kitchen Location</div>
+              <div class="ci-val">Kitchen 2 Kongo, Mauritius</div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--f300)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">WhatsApp</div>
+              <div class="ci-val"><a href="https://wa.me/2348024655191" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">wa.me/2348024655191</a></div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--f300)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Order Hours</div>
+              <div class="ci-val">Mon – Sat · 7:00am – 7:00pm</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap rv" style="transition-delay:.12s">
+          <div class="cf-title">Send a Message</div>
+          <p class="cf-sub">We reply via WhatsApp. Leave us a note and we will get back to you promptly.</p>
+          <form onsubmit="submitContact(event)" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="cf-name">Your Name</label>
+              <input class="form-input" id="cf-name" type="text" placeholder="Jane Smith" autocomplete="name" required aria-required="true"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-email">Email Address</label>
+              <input class="form-input" id="cf-email" type="email" placeholder="jane@example.com" autocomplete="email" required aria-required="true"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-msg">Message</label>
+              <textarea class="form-textarea" id="cf-msg" placeholder="Tell us what you need — custom order, catering event, bulk pack, or just a question..." required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="form-submit" aria-label="Send message via WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Send via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /content -->
+
+  <!-- ── Footer ── -->
+  <footer role="contentinfo">
+    <div class="foot-in">
+      <div class="foot-grid">
+        <!-- Brand col -->
+        <div>
+          <div class="foot-brand-logo">
+            <div class="fbl-mk" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 18L3 5h14l-1 13H4z" fill="rgba(255,255,255,.92)"/>
+                <path d="M2 5h16" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="7" y="1" width="6" height="5" rx="3" fill="rgba(255,255,255,.7)"/>
+              </svg>
+            </div>
+            <span class="fbl-name">KCBlendz</span>
+          </div>
+          <p class="foot-tag">Premium agro-processed health &amp; wellness products crafted with love in Mauritius and Nigeria.</p>
+          <div class="foot-contacts">
+            <div class="fci">
+              <div class="fci-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--f300)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.59A2 2 0 0 1 3.77 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <a href="tel:+2348024655191">+234 802 465 5191</a>
+            </div>
+            <div class="fci">
+              <div class="fci-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--a300)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              Kitchen 2 Kongo, Mauritius
+            </div>
+            <div class="fci">
+              <div class="fci-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--f300)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <a href="https://wa.me/2348024655191" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu col -->
+        <div>
+          <div class="foot-col-h">Menu</div>
+          <div class="foot-links">
+            <span class="fl" onclick="setCat('smoothies',document.querySelector('[data-cat=smoothies]'));goTo('prods-sec')">Smoothies</span>
+            <span class="fl" onclick="setCat('sorbets',document.querySelector('[data-cat=sorbets]'));goTo('prods-sec')">Sorbets</span>
+            <span class="fl" onclick="setCat('fruit-salads',document.querySelector('[data-cat=fruit-salads]'));goTo('prods-sec')">Fruit Salads</span>
+            <span class="fl" onclick="setCat('wellness',document.querySelector('[data-cat=wellness]'));goTo('prods-sec')">Wellness Shots</span>
+            <span class="fl" onclick="setCat('packs',document.querySelector('[data-cat=packs]'));goTo('prods-sec')">Party Packs</span>
+            <span class="fl" onclick="openBuilder()">Custom Builder</span>
+          </div>
+        </div>
+
+        <!-- Info col -->
+        <div>
+          <div class="foot-col-h">Company</div>
+          <div class="foot-links">
+            <span class="fl" onclick="goTo('hero')">Home</span>
+            <span class="fl" onclick="goTo('sub-sec')">Subscribe &amp; Save</span>
+            <span class="fl" onclick="goTo('wellness-sec')">Wellness Hub</span>
+            <span class="fl" onclick="goTo('contact-sec')">Contact Us</span>
+            <span class="fl" onclick="changeStore()">Change Store</span>
+          </div>
+        </div>
+
+        <!-- Connect col -->
+        <div>
+          <div class="foot-col-h">Connect</div>
+          <div class="foot-links">
+            <a class="fl" href="https://wa.me/2348024655191" target="_blank" rel="noopener noreferrer">
+              <span style="display:flex;align-items:center;gap:6px">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                WhatsApp
+              </span>
+            </a>
+            <a class="fl" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+              <span style="display:flex;align-items:center;gap:6px">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+                Instagram
+              </span>
+            </a>
+            <a class="fl" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+              <span style="display:flex;align-items:center;gap:6px">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                Facebook
+              </span>
+            </a>
+            <a class="fl" href="tel:+2348024655191">
+              <span style="display:flex;align-items:center;gap:6px">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.59A2 2 0 0 1 3.77 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call Us
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <p class="foot-copy">&copy; 2025 KCBlendz. All rights reserved. Made with care.</p>
+        <div class="socials" aria-label="Social media links">
+          <a class="soc" href="https://wa.me/2348024655191" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+          <a class="soc" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+          </a>
+          <a class="soc" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /app -->
+
+<!-- ═══════════════ CART SIDEBAR ═══════════════ -->
+<div id="cart-ov" onclick="closeCart()" aria-hidden="true"></div>
+<aside id="cart" aria-label="Shopping cart" aria-hidden="true" role="complementary">
+  <div class="cart-hd">
+    <div class="cart-hd-left">
+      <h2>Your Cart</h2>
+      <p id="cart-count">Review your items before ordering</p>
+    </div>
+    <button class="cart-x" onclick="closeCart()" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty" id="cart-empty">
+      <div class="cart-empty-ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--w40)" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </div>
+      <h4>Your cart is empty</h4>
+      <p>Add something delicious to get started</p>
+    </div>
+  </div>
+  <div class="cart-ft">
+    <div class="ctrow"><span>Subtotal</span><span id="cart-subtotal">Rs&nbsp;0</span></div>
+    <div class="ctrow"><span>Delivery</span><span>Confirmed on WhatsApp</span></div>
+    <div class="ctrow grand"><span>Total</span><span id="cart-grand">Rs&nbsp;0</span></div>
+    <p class="cart-note">Order placed &amp; confirmed via WhatsApp. Payment on delivery.</p>
+    <button class="chk-btn" onclick="checkout()" aria-label="Checkout via WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      Order via WhatsApp
+    </button>
+  </div>
+</aside>
+
+<!-- ═══════════════ BUILDER MODAL ═══════════════ -->
+<div id="bld-ov" aria-modal="true" role="dialog" aria-labelledby="bld-title">
+  <div id="bld">
+    <!-- Builder header -->
+    <div class="bld-hd">
+      <div class="bld-hd-t">
+        <h2 id="bld-title">Custom Smoothie Builder</h2>
+        <p>Design your perfect blend from scratch</p>
+      </div>
+      <button class="bld-x" onclick="closeBuilder()" aria-label="Close builder">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Steps indicator -->
+    <div class="bld-steps" role="tablist" aria-label="Builder steps">
+      <div class="bstep cur" role="tab" aria-selected="true" tabindex="0" onclick="goStep(0)" aria-label="Step 1: Cup Size">
+        <div class="bsnum">1</div><div class="bslbl">Cup Size</div>
+      </div>
+      <div class="bstep" role="tab" aria-selected="false" tabindex="-1" onclick="goStep(1)" aria-label="Step 2: Fruits">
+        <div class="bsnum">2</div><div class="bslbl">Fruits</div>
+      </div>
+      <div class="bstep" role="tab" aria-selected="false" tabindex="-1" onclick="goStep(2)" aria-label="Step 3: Base">
+        <div class="bsnum">3</div><div class="bslbl">Base</div>
+      </div>
+      <div class="bstep" role="tab" aria-selected="false" tabindex="-1" onclick="goStep(3)" aria-label="Step 4: Boosters &amp; Preview">
+        <div class="bsnum">4</div><div class="bslbl">Boosters</div>
+      </div>
+    </div>
+
+    <!-- Builder body -->
+    <div class="bld-body">
+
+      <!-- Step 1: Size -->
+      <div class="bpanel on" id="bpanel-0" role="tabpanel" aria-labelledby="step1-label">
+        <div class="bstep-t" id="step1-label">Choose Cup Size</div>
+        <div class="size-grid" id="bld-sizes"></div>
+      </div>
+
+      <!-- Step 2: Fruits -->
+      <div class="bpanel" id="bpanel-1" role="tabpanel" aria-labelledby="step2-label">
+        <div class="bstep-t" id="step2-label">Choose Your Fruits <span id="fruit-ctr">0 / 3 selected</span></div>
+        <div class="fruit-grid" id="bld-fruits"></div>
+      </div>
+
+      <!-- Step 3: Base -->
+      <div class="bpanel" id="bpanel-2" role="tabpanel" aria-labelledby="step3-label">
+        <div class="bstep-t" id="step3-label">Choose Your Base</div>
+        <div class="base-grid">
+          <div class="bcrd on" role="radio" aria-checked="true" tabindex="0"
+            onclick="pickBase(this,'milk')" onkeydown="if(event.key==='Enter'||event.key===' ')pickBase(this,'milk')">
+            <div class="bcrd-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--w80)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 2h8l2 6v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8L8 2z"/><path d="M6 8h12M12 12v4"/></svg>
+            </div>
+            <div class="bcrd-name">With Milk</div>
+            <div class="bcrd-sub">Creamy, rich texture &amp; extra protein</div>
+          </div>
+          <div class="bcrd" role="radio" aria-checked="false" tabindex="0"
+            onclick="pickBase(this,'water')" onkeydown="if(event.key==='Enter'||event.key===' ')pickBase(this,'water')">
+            <div class="bcrd-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--w80)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="bcrd-name">Dairy-Free</div>
+            <div class="bcrd-sub">Lighter body, natural fruit flavour</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4: Add-ons + Preview -->
+      <div class="bpanel" id="bpanel-3" role="tabpanel" aria-labelledby="step4-label">
+        <div class="bstep-t" id="step4-label">Nutritional Boosters <span style="color:var(--w40);text-transform:none;font-size:.73rem;font-weight:500">Optional · each +Rs 20</span></div>
+        <div class="addon-grid" id="bld-addons"></div>
+
+        <div class="bstep-t" style="margin-top:var(--s4)">Your Blend Preview</div>
+        <div class="bprev">
+          <div class="bprev-cup" id="prev-cup"></div>
+          <div class="bprev-info">
+            <div class="bprev-name" id="prev-name">Your Custom Blend</div>
+            <div class="bprev-desc" id="prev-desc">Select your options above</div>
+            <div class="bprev-price" id="prev-price"><span class="bprev-cur">Rs&nbsp;</span>150</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /bld-body -->
+
+    <!-- Builder footer -->
+    <div class="bld-ft">
+      <button id="bld-bk" class="bk-btn" onclick="bldBack()" aria-label="Previous step">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back
+      </button>
+      <button id="bld-nx" class="nx-btn" onclick="bldNext()" aria-label="Next step">
+        Continue
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <button id="bld-add" class="add-btn" style="display:none" onclick="finalBlend()" aria-label="Add blend to cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Add to Cart
+      </button>
+    </div>
+
+  </div><!-- /bld -->
+</div><!-- /bld-ov -->
+
+<!-- ═══════════════ TOAST ═══════════════ -->
+<div id="toasts" aria-live="polite" aria-atomic="true"></div>
+
+<!-- Script -->
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
